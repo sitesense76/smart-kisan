@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farming &amp; Schemes Guide — Smart Kisan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4ac7f35394780165===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sunlight': '#FFF6D6',
+        'on-sunlight': '#3D2B00',
+        'success': '#1B6B3A',
+        'on-success': '#FFFFFF',
+        'warning': '#9B6F00',
+        'on-warning': '#060606',
+        'light-primary': '#005127',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B6B3A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCBB2F',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#782C39',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFD9DC',
+        'light-on-tertiary-container': '#5C1625',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF6',
+        'light-on-background': '#121E16',
+        'light-surface': '#F6FBF6',
+        'light-surface-dim': '#D7E6DA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EBF5EC',
+        'light-surface-container': '#E2EFE4',
+        'light-surface-container-high': '#D7E6DA',
+        'light-surface-container-highest': '#CBE0CF',
+        'light-on-surface': '#121E16',
+        'light-surface-variant': '#DBE5D9',
+        'light-on-surface-variant': '#404940',
+        'light-outline': '#707A6F',
+        'light-outline-variant': '#BFC9BD',
+        'light-inverse-surface': '#26332B',
+        'light-inverse-on-surface': '#E5F5E8',
+        'light-inverse-primary': '#8AD89C',
+        'dark-primary': '#8AD89C',
+        'dark-on-primary': '#003919',
+        'dark-primary-container': '#1B6B3A',
+        'dark-on-primary-container': '#C4FFCD',
+        'dark-secondary': '#FCBB2F',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#7C5800',
+        'dark-on-secondary-container': '#FFEED7',
+        'dark-tertiary': '#FFB2BA',
+        'dark-on-tertiary': '#5C1625',
+        'dark-tertiary-container': '#782C39',
+        'dark-on-tertiary-container': '#FFD9DC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#09160F',
+        'dark-on-background': '#D7E6DA',
+        'dark-surface': '#09160F',
+        'dark-surface-dim': '#09160F',
+        'dark-surface-bright': '#2F3C33',
+        'dark-surface-container-lowest': '#05110A',
+        'dark-surface-container-low': '#121E16',
+        'dark-surface-container': '#16221A',
+        'dark-surface-container-high': '#202D24',
+        'dark-surface-container-highest': '#2B382F',
+        'dark-on-surface': '#D7E6DA',
+        'dark-surface-variant': '#404940',
+        'dark-on-surface-variant': '#BFC9BD',
+        'dark-outline': '#899389',
+        'dark-outline-variant': '#404940',
+        'dark-inverse-surface': '#D7E6DA',
+        'dark-inverse-on-surface': '#26332B',
+        'dark-inverse-primary': '#1C6C3B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: "Instrument Sans", "Noto Sans Devanagari", sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Shared Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">eco</span>
+        </div>
+        <div class="min-w-0">
+          <p class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-i18n="brand">Smart Kisan</p>
+          <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Niphad, Nashik • MH</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <div class="inline-flex items-center rounded-full bg-light-surface-container p-gutter-xs border border-light-outline-variant" role="group" aria-label="Language selector">
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">EN</button>
+          <button type="button" onclick="setLang(&#39;hi&#39;)" data-lang-btn="hi" class="px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">हिं</button>
+          <button type="button" onclick="setLang(&#39;mr&#39;)" data-lang-btn="mr" class="px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">मरा</button>
+        </div>
+        <a href="../home-dashboard/HomeDashboard.html#tips-section" aria-label="Farming alerts" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+          <span class="absolute top-2 right-2 w-2.5 h-2.5 rounded-full bg-light-error"></span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-24 flex flex-col gap-gutter-lg">
+
+      <section class="flex items-start justify-between gap-gutter-sm">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg" data-i18n="pageTitle">Farming &amp; Schemes Guide</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-i18n="pageSub">Fertilizer schedule, crop stages &amp; govt benefits</p>
+        </div>
+      </section>
+
+      <!-- COMPONENT: tabs-horizontal -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Guide sections" class="grid grid-cols-2 p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant">
+          <button role="tab" id="tab-fertilizer" aria-selected="true" aria-controls="panel-fertilizer" onclick="switchTab(&#39;fertilizer&#39;)" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tabFert">Fertilizer Guide</span>
+          </button>
+          <button role="tab" id="tab-schemes" aria-selected="false" aria-controls="panel-schemes" onclick="switchTab(&#39;schemes&#39;)" class="min-h-[44px] px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tabSchemes">Govt Schemes</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Fertilizer & Crop Guide -->
+        <div role="tabpanel" id="panel-fertilizer" aria-labelledby="tab-fertilizer" class="flex flex-col gap-gutter-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-i18n="cropLbl">Crop</span>
+              <select id="guide-crop" onchange="updateGuide()" class="min-h-[48px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+                <option value="onion">Onion (Rabi)</option>
+                <option value="soybean">Soybean (Kharif)</option>
+                <option value="sugarcane">Sugarcane</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-i18n="soilLbl">Soil Type</span>
+              <select id="guide-soil" onchange="updateGuide()" class="min-h-[48px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface">
+                <option value="black">Black Cotton (Regur)</option>
+                <option value="loamy">Medium Loamy</option>
+                <option value="red">Red Laterite</option>
+              </select>
+            </label>
+          </div>
+
+          <article id="guide-card" class="bg-sunlight text-on-sunlight border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h2 id="guide-title" class="font-headline text-headline-md" data-design-text-token="headline-md">Onion • Black Cotton Soil</h2>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Per Acre</span>
+            </div>
+            <p id="guide-npk" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">NPK: 40:20:20 kg/acre</p>
+            <p id="guide-fert" class="font-body text-body-md" data-design-text-token="body-md">Basal: 1 bag DAP + 15 kg MOP at transplanting. Top dress: 25 kg Urea at 30 &amp; 45 days.</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md" data-i18n="stagesTitle">Growing Stages &amp; Irrigation</h3>
+            <ul id="guide-stages" class="flex flex-col gap-gutter-sm"></ul>
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sowing Window</p>
+                <p id="guide-sowing" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Oct – Nov</p>
+              </div>
+              <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Harvesting</p>
+                <p id="guide-harvest" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Feb – Mar</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel 2: Government Schemes -->
+        <div role="tabpanel" id="panel-schemes" aria-labelledby="tab-schemes" hidden class="flex flex-col gap-gutter-md">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">PM-KISAN Samman Nidhi</h3>
+                <p class="font-body text-body-md text-light-primary font-semibold" data-design-text-token="body-md">₹6,000 / year in 3 installments</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-sunlight text-on-sunlight font-label text-label-sm" data-design-text-token="label-sm">Central</span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Eligibility: Landholding farmer families with Aadhaar-seeded bank account and completed e-KYC.</p>
+            <footer class="pt-gutter-xs flex justify-end">
+              <a href="https://pmkisan.gov.in" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+                <span>pmkisan.gov.in</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pradhan Mantri Fasal Bima Yojana</h3>
+                <p class="font-body text-body-md text-light-primary font-semibold" data-design-text-token="body-md">Crop loss insurance against weather risks</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-sunlight text-on-sunlight font-label text-label-sm" data-design-text-token="label-sm">Central</span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Eligibility: Loanee &amp; non-loanee farmers growing notified Kharif/Rabi crops (₹1 nominal premium in MH).</p>
+            <footer class="pt-gutter-xs flex justify-end">
+              <a href="https://pmfby.gov.in" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+                <span>pmfby.gov.in</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kisan Credit Card (KCC)</h3>
+                <p class="font-body text-body-md text-light-primary font-semibold" data-design-text-token="body-md">Crop loans at subsidized 4% interest</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-sunlight text-on-sunlight font-label text-label-sm" data-design-text-token="label-sm">Banking</span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Eligibility: Farmers, tenant cultivators, and SHGs. Apply via nearest nationalized or cooperative bank.</p>
+            <footer class="pt-gutter-xs flex justify-end">
+              <a href="https://www.myscheme.gov.in/schemes/kcc" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+                <span>myscheme.gov.in</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Maharashtra MahaDBT &amp; Namo Shetkari</h3>
+                <p class="font-body text-body-md text-light-primary font-semibold" data-design-text-token="body-md">Additional ₹6,000/yr + Drip &amp; Farm Pond subsidy</p>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Maharashtra</span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Eligibility: Maharashtra farmers with 7/12 extract (Satbara) registered on MahaDBT Farmer Portal.</p>
+            <footer class="pt-gutter-xs flex justify-end">
+              <a href="https://mahadbt.maharashtra.gov.in" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+                <span>mahadbt.maharashtra.gov.in</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant grid grid-cols-5 px-gutter-xs py-gutter-xs">
+      <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary text-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm leading-tight" data-design-text-token="label-sm" data-i18n="navHome">Home</span>
+      </a>
+      <a href="../mandi-finder/MandiPriceFinder.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary text-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+        <span class="font-label text-label-sm leading-tight" data-design-text-token="label-sm" data-i18n="navMandi">Mandi</span>
+      </a>
+      <a href="../crop-doctor/CropDiseaseDoctor.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary text-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">psychiatry</span>
+        <span class="font-label text-label-sm leading-tight" data-design-text-token="label-sm" data-i18n="navDoctor">Crop Doctor</span>
+      </a>
+      <a href="../farming-guide/FarmingGuide.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md bg-light-surface-container text-light-primary text-center">
+        <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm leading-tight" data-design-text-token="label-sm" data-i18n="navGuide">Farming Guide</span>
+      </a>
+      <a href="../farmer-profile/FarmerProfile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary text-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm leading-tight" data-design-text-token="label-sm" data-i18n="navProfile">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    const guides = {
+      onion: {
+        npk: "NPK: 40:20:20 kg/acre",
+        fert: "Basal: 1 bag DAP + 15 kg MOP at transplanting. Top dress: 25 kg Urea at 30 & 45 days.",
+        sowing: "Oct – Nov", harvest: "Feb – Mar",
+        stages: [
+          "1. Transplanting (Day 1–15): Light irrigation every 4–5 days.",
+          "2. Vegetative Growth (Day 16–50): Drip/furrow every 7 days; apply 1st Urea dose.",
+          "3. Bulb Formation (Day 51–90): Consistent moisture; avoid waterlogging."
+        ]
+      },
+      soybean: {
+        npk: "NPK: 12:30:12 kg/acre",
+        fert: "Basal: 1 bag DAP + 10 kg Sulphur at sowing. Rhizobium seed treatment recommended.",
+        sowing: "Jun – Jul", harvest: "Oct – Nov",
+        stages: [
+          "1. Germination (Day 1–12): Relies on monsoon moisture; ensure good drainage.",
+          "2. Flowering (Day 30–50): Critical irrigation if dry spell exceeds 12 days.",
+          "3. Pod Filling (Day 51–80): One protective irrigation boosts grain weight."
+        ]
+      },
+      sugarcane: {
+        npk: "NPK: 100:45:45 kg/acre",
+        fert: "Split nitrogen in 4 doses (planting, 6 wks, 12 wks, earthing-up) with FYM 8 tonnes/acre.",
+        sowing: "Jan – Feb (Suru)", harvest: "12–14 Months",
+        stages: [
+          "1. Germination (Day 1–35): Light irrigation every 5–6 days.",
+          "2. Tillering (Day 36–100): Drip irrigation 2–3 times/week.",
+          "3. Grand Growth (Month 4–9): Highest water & nutrient demand."
+        ]
+      }
+    };
+
+    function updateGuide() {
+      const cropEl = document.getElementById('guide-crop');
+      const soilEl = document.getElementById('guide-soil');
+      const g = guides[cropEl.value];
+      document.getElementById('guide-title').textContent =
+        cropEl.options[cropEl.selectedIndex].text.split(' ')[0] + ' • ' + soilEl.options[soilEl.selectedIndex].text;
+      document.getElementById('guide-npk').textContent = g.npk;
+      document.getElementById('guide-fert').textContent = g.fert;
+      document.getElementById('guide-sowing').textContent = g.sowing;
+      document.getElementById('guide-harvest').textContent = g.harvest;
+      document.getElementById('guide-stages').innerHTML = g.stages.map(s =>
+        `<li class="p-gutter-sm rounded-md bg-light-surface-container-low font-body text-body-md text-light-on-surface">${s}</li>`
+      ).join('');
+    }
+
+    function switchTab(tab) {
+      const isFert = tab === 'fertilizer';
+      document.getElementById('panel-fertilizer').hidden = !isFert;
+      document.getElementById('panel-schemes').hidden = isFert;
+      document.getElementById('tab-fertilizer').setAttribute('aria-selected', isFert);
+      document.getElementById('tab-schemes').setAttribute('aria-selected', !isFert);
+      document.getElementById('tab-fertilizer').className = isFert
+        ? 'min-h-[44px] px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary transition-colors duration-state-change'
+        : 'min-h-[44px] px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      document.getElementById('tab-schemes').className = !isFert
+        ? 'min-h-[44px] px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary transition-colors duration-state-change'
+        : 'min-h-[44px] px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+    }
+
+    if (window.location.hash === '#schemes') switchTab('schemes');
+    updateGuide();
+
+    const i18n = {
+      en: { brand: "Smart Kisan", pageTitle: "Farming & Schemes Guide", pageSub: "Fertilizer schedule, crop stages & govt benefits", tabFert: "Fertilizer Guide", tabSchemes: "Govt Schemes", cropLbl: "Crop", soilLbl: "Soil Type", stagesTitle: "Growing Stages & Irrigation", navHome: "Home", navMandi: "Mandi", navDoctor: "Crop Doctor", navGuide: "Farming Guide", navProfile: "Profile" },
+      hi: { brand: "स्मार्ट किसान", pageTitle: "खेती और योजना गाइड", pageSub: "खाद समय सारिणी, फसल चरण और सरकारी लाभ", tabFert: "खाद गाइड", tabSchemes: "सरकारी योजनाएं", cropLbl: "फसल", soilLbl: "मिट्टी का प्रकार", stagesTitle: "फसल चरण और सिंचाई", navHome: "होम", navMandi: "मंडी", navDoctor: "फसल डॉक्टर", navGuide: "खेती गाइड", navProfile: "प्रोफ़ाइल" },
+      mr: { brand: "स्मार्ट किसान", pageTitle: "शेती व योजना माहिती", pageSub: "खत वेळापत्रक, पिक अवस्था व शासकीय लाभ", tabFert: "खत मार्गदर्शक", tabSchemes: "शासकीय योजना", cropLbl: "पिक", soilLbl: "मातीचा प्रकार", stagesTitle: "वाढीचे टप्पे व पाणी व्यवस्थापन", navHome: "मुख्यपृष्ठ", navMandi: "बाजारभाव", navDoctor: "पिक डॉक्टर", navGuide: "शेती माहिती", navProfile: "प्रोफाइल" }
+    };
+
+    function setLang(lang) {
+      const dict = i18n[lang] || i18n.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === lang;
+        btn.className = active
+          ? 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+          : 'px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm';
+      });
+      try { localStorage.setItem('smart_kisan_lang', lang); } catch (e) {}
+    }
+
+    try {
+      const saved = localStorage.getItem('smart_kisan_lang');
+      if (saved && i18n[saved]) setLang(saved);
+    } catch (e) {}
+  </script>
+
+
+</body></html>

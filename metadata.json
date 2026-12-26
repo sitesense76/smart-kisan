@@ -1,0 +1,6 @@
+{
+  "name": "Smart Kisan",
+  "description": "Smart Kisan — your daily farm assistant for weather alerts, APMC mandi price comparisons, crop disease checks, fertilizer schedules, and government schemes in English, Hindi, and Marathi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
